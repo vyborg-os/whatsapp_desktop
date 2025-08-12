@@ -1,0 +1,36 @@
+2025-08-12 22:46:59 | INFO     | core.logger:setup_logging:66 - Logging initialized - Level: INFO, File: /Users/apple/Downloads/whatsapp_desktop/logs/agent_20250812_224659.log
+2025-08-12 22:46:59 | INFO     | logging:callHandlers:1744 - 🤖 Starting AI Desktop Agent...
+2025-08-12 22:46:59 | INFO     | logging:callHandlers:1744 - 🧠 Initializing AI Desktop Agent components...
+2025-08-12 22:46:59 | INFO     | logging:callHandlers:1744 - Initializing LLM clients...
+2025-08-12 22:46:59 | DEBUG    | logging:callHandlers:1744 - Starting new HTTP connection (1): localhost:11434
+2025-08-12 22:46:59 | DEBUG    | logging:callHandlers:1744 - http://localhost:11434 "GET /api/tags HTTP/1.1" 200 343
+2025-08-12 22:46:59 | INFO     | logging:callHandlers:1744 - ✅ Ollama client active with model: llama3:latest
+2025-08-12 22:46:59 | INFO     | logging:callHandlers:1744 - ✅ LLM client initialized
+2025-08-12 22:46:59 | INFO     | logging:callHandlers:1744 - 🔧 Loading automation skills...
+2025-08-12 22:46:59 | INFO     | logging:callHandlers:1744 - ✅ Loaded skill: whatsapp
+2025-08-12 22:46:59 | WARNING  | logging:callHandlers:1744 - Gmail credentials file not found. Please set up Gmail API credentials.
+2025-08-12 22:46:59 | WARNING  | logging:callHandlers:1744 - ⚠️ Skill gmail not available
+2025-08-12 22:46:59 | INFO     | logging:callHandlers:1744 - ✅ macOS Office automation available via AppleScript
+2025-08-12 22:46:59 | INFO     | logging:callHandlers:1744 - ✅ Loaded skill: office
+2025-08-12 22:46:59 | INFO     | logging:callHandlers:1744 - ✅ Loaded skill: file_manager
+2025-08-12 22:46:59 | INFO     | logging:callHandlers:1744 - ✅ Loaded skill: browser
+2025-08-12 22:46:59 | INFO     | logging:callHandlers:1744 - ✅ Skill manager initialized
+2025-08-12 22:46:59 | INFO     | logging:callHandlers:1744 - 🧠 Initializing memory system...
+2025-08-12 22:46:59 | WARNING  | logging:callHandlers:1744 - ⚠️ SentenceTransformers not available - memory search will be limited
+2025-08-12 22:46:59 | WARNING  | logging:callHandlers:1744 - ChromaDB or embeddings not available, using simple storage
+2025-08-12 22:46:59 | INFO     | logging:callHandlers:1744 - ✅ Memory system initialized
+2025-08-12 22:46:59 | INFO     | logging:callHandlers:1744 - ✅ Memory manager initialized
+2025-08-12 22:46:59 | INFO     | logging:callHandlers:1744 - 🎤 Initializing speech-to-text...
+2025-08-12 22:46:59 | ERROR    | logging:callHandlers:1744 - ❌ Failed to initialize STT: Could not find PyAudio; check installation
+2025-08-12 22:46:59 | INFO     | logging:callHandlers:1744 - 🔊 Initializing text-to-speech...
+2025-08-12 22:47:00 | INFO     | logging:callHandlers:1744 - ✅ TTS engine initialized
+2025-08-12 22:47:00 | INFO     | logging:callHandlers:1744 - ✅ Voice manager initialized
+2025-08-12 22:47:00 | INFO     | logging:callHandlers:1744 - 🚀 All components initialized successfully
+2025-08-12 22:47:01 | INFO     | logging:callHandlers:1744 - ✅ Agent initialized successfully
+2025-08-12 22:47:01 | INFO     | logging:callHandlers:1744 - 🎤 Voice commands ready
+2025-08-12 22:47:01 | INFO     | logging:callHandlers:1744 - 💬 Type 'help' for available commands
+2025-08-12 22:47:01 | INFO     | logging:callHandlers:1744 - 🖥️ Starting GUI interface...
+2025-08-12 22:47:11 | DEBUG    | logging:callHandlers:1744 - Using selector: KqueueSelector
+2025-08-12 22:47:11 | INFO     | logging:callHandlers:1744 - 📝 Processing command from text: hi...
+2025-08-12 22:49:12 | ERROR    | logging:callHandlers:1744 - Ollama chat error: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=120)
+2025-08-12 22:49:12 | ERROR    | logging:callHandlers:1744 - ❌ Error processing command: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=120)

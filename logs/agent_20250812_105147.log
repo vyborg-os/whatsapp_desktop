@@ -1,0 +1,34 @@
+2025-08-12 10:51:47 | INFO     | core.logger:setup_logging:66 - Logging initialized - Level: INFO, File: /Users/apple/Downloads/whatsapp_desktop/logs/agent_20250812_105147.log
+2025-08-12 10:51:47 | INFO     | logging:callHandlers:1744 - 🤖 Starting AI Desktop Agent...
+2025-08-12 10:51:47 | INFO     | logging:callHandlers:1744 - 🧠 Initializing AI Desktop Agent components...
+2025-08-12 10:51:47 | INFO     | logging:callHandlers:1744 - Initializing LLM clients...
+2025-08-12 10:51:47 | DEBUG    | logging:callHandlers:1744 - Starting new HTTP connection (1): localhost:11434
+2025-08-12 10:51:47 | WARNING  | logging:callHandlers:1744 - Ollama not available: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/tags (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x117381400>: Failed to establish a new connection: [Errno 61] Connection refused'))
+2025-08-12 10:51:47 | WARNING  | logging:callHandlers:1744 - Ollama not available, trying Hugging Face...
+2025-08-12 10:51:47 | WARNING  | logging:callHandlers:1744 - Transformers not available, using simple client...
+2025-08-12 10:51:47 | INFO     | logging:callHandlers:1744 - ✅ Simple LLM client active (testing mode)
+2025-08-12 10:51:47 | INFO     | logging:callHandlers:1744 - ✅ LLM client initialized
+2025-08-12 10:51:47 | INFO     | logging:callHandlers:1744 - 🔧 Loading automation skills...
+2025-08-12 10:51:47 | INFO     | logging:callHandlers:1744 - ✅ Loaded skill: whatsapp
+2025-08-12 10:51:47 | WARNING  | logging:callHandlers:1744 - Gmail credentials file not found. Please set up Gmail API credentials.
+2025-08-12 10:51:47 | WARNING  | logging:callHandlers:1744 - ⚠️ Skill gmail not available
+2025-08-12 10:51:47 | INFO     | logging:callHandlers:1744 - ✅ macOS Office automation available via AppleScript
+2025-08-12 10:51:47 | INFO     | logging:callHandlers:1744 - ✅ Loaded skill: office
+2025-08-12 10:51:47 | INFO     | logging:callHandlers:1744 - ✅ Loaded skill: file_manager
+2025-08-12 10:51:47 | INFO     | logging:callHandlers:1744 - ✅ Loaded skill: browser
+2025-08-12 10:51:47 | INFO     | logging:callHandlers:1744 - ✅ Skill manager initialized
+2025-08-12 10:51:47 | INFO     | logging:callHandlers:1744 - 🧠 Initializing memory system...
+2025-08-12 10:51:47 | WARNING  | logging:callHandlers:1744 - ⚠️ SentenceTransformers not available - memory search will be limited
+2025-08-12 10:51:47 | WARNING  | logging:callHandlers:1744 - ChromaDB or embeddings not available, using simple storage
+2025-08-12 10:51:48 | INFO     | logging:callHandlers:1744 - ✅ Memory system initialized
+2025-08-12 10:51:48 | INFO     | logging:callHandlers:1744 - ✅ Memory manager initialized
+2025-08-12 10:51:48 | INFO     | logging:callHandlers:1744 - 🎤 Initializing speech-to-text...
+2025-08-12 10:51:48 | ERROR    | logging:callHandlers:1744 - ❌ Failed to initialize STT: Could not find PyAudio; check installation
+2025-08-12 10:51:48 | INFO     | logging:callHandlers:1744 - 🔊 Initializing text-to-speech...
+2025-08-12 10:51:48 | INFO     | logging:callHandlers:1744 - ✅ TTS engine initialized
+2025-08-12 10:51:48 | INFO     | logging:callHandlers:1744 - ✅ Voice manager initialized
+2025-08-12 10:51:48 | INFO     | logging:callHandlers:1744 - 🚀 All components initialized successfully
+2025-08-12 10:51:49 | INFO     | logging:callHandlers:1744 - ✅ Agent initialized successfully
+2025-08-12 10:51:49 | INFO     | logging:callHandlers:1744 - 🎤 Voice commands ready
+2025-08-12 10:51:49 | INFO     | logging:callHandlers:1744 - 💬 Type 'help' for available commands
+2025-08-12 10:51:49 | INFO     | logging:callHandlers:1744 - 🖥️ Starting GUI interface...
